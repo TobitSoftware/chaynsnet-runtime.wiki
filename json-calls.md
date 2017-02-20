@@ -26,11 +26,14 @@ This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produ
 ```
 ### JSONCall result object
 
-| key             	|         type        	| description                                                	|
-|-----------------	|:-------------------:	|------------------------------------------------------------	|
-| id        	|        number       	| unique id that passed with config 	|
-| parameter 	| object(string: any) 	| parameter property from config object                	|
-| data            	| object(string: any) 	| result data                                         	|
+| key             	   |         type        	        | description                                                	                        |
+|--------------	   |:-------------------:	|------------------------------------------------------------	|
+| id        	           | number       	        | unique id that passed with config 	                                |
+| parameter 	   | object(string: any)      | parameter property from config object                	        |
+| data            	   | object(string: any)      | result data                                                                     	|
+| error                 | object                  	| only on error                                        	                                |
+| error.id             | number               	| Id of the error                                       	                                |
+| error.message  | string 	                        | error message                                     	                                |
 
 ```json
 {
