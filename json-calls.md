@@ -3,7 +3,7 @@
 The JSONCalls are used to communicate with the environments like DavidClient or Clipinc.  
 This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produkte:chayns:chaynscalls).
 
-### default JSONCall config
+### JSONCall config object
 
 | key             	|         type        	| description                                                	|
 |-----------------	|:-------------------:	|------------------------------------------------------------	|
@@ -22,6 +22,21 @@ This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produ
     "parameter": {},
     "data": {}
   }
+}
+```
+### JSONCall result object
+
+| key             	|         type        	| description                                                	|
+|-----------------	|:-------------------:	|------------------------------------------------------------	|
+| id        	|        number       	| unique id that passed with config 	|
+| parameter 	| object(string: any) 	| parameter property from config object                	|
+| data            	| object(string: any) 	| result data                                         	|
+
+```json
+{
+    "id": 1,
+    "parameter": {},
+    "data": {}
 }
 ```
 
