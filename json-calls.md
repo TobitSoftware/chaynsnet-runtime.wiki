@@ -15,7 +15,7 @@ This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produ
 {
   "action": "1",
   "value": {
-    "callback": "callback",
+    "callback": "path.callbackName",
     "id": 1,
     "parameter": {},
     "data": {}
