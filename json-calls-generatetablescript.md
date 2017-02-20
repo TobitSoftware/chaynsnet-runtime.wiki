@@ -15,13 +15,12 @@ const getWrapper = (body) => (
 </table>`
 );
 
-const getRow = ({name, action, data = {}, note = ''}) => (
+const getRow = ({name, action, data = {}, note = {}}) => (
     `<tr>
     <td style="text-align: center">${name}</td>
     <td style="text-align: center">${action}</td>
     <td style="width:auto">
-        <pre lang="json">
-${JSON.stringify({
+        <pre lang="json">${JSON.stringify({
         "action": action,
         "value": {
             "callback": "path.callbackName",
@@ -29,10 +28,11 @@ ${JSON.stringify({
             "parameter": {},
             "data": data
         }
-    }, null, 4)}
-        </pre>
+    }, null, 4)}</pre>
     </td>
-    <td>${note}</td>
+    <td>${note.text || ''}
+        ${note.json ? `<pre lang="json">${JSON.stringify(note.json, null, 4)}</pre>` : ''}
+    </td>
 </tr>`
 );
 
