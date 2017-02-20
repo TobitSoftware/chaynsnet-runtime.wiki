@@ -5,11 +5,13 @@ This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produ
 
 ### default JSONCall config
 
-**action**: actionId    
-**value.callback**: callback as string  
-**value.id**: unique id that indentify the call instance in the callback    
-**value.parameter**: contained in callback without modification     
-**data**: call specific data    
+| key             	|         type        	| description                                                	|
+|-----------------	|:-------------------:	|------------------------------------------------------------	|
+| action          	|        number       	| actionId                                                   	|
+| value.callback  	|        string       	| path to callback function                                  	|
+| value.id        	|        number       	| unique id that indentify the call instance in the callback 	|
+| value.parameter 	| object(string: any) 	| contained in callback without modification                 	|
+| data            	| object(string: any) 	| call specific data                                         	|
 
 ```json
 {
