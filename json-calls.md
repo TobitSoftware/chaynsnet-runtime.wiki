@@ -1,32 +1,50 @@
-<table dir="auto">
-    <thead>
-        <tr>
-            <th style="text-align: center; width:15%">Name</th>
-            <th style="text-align: center; width:7%">Action</th>
-            <th style="width:68%">Example</th>
-            <th style="width:10%">Note</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-    <td style="text-align: center">getAccessToken</td>
-    <td style="text-align: center">1</td>
-    <td style="width:auto">
-        <pre lang="json">
+## ChaynsWebLight native JSONCalls
+
+The JSONCalls are used to communicate with the enviorments like DavidClient or Clipinc.  
+This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produkte:chayns:chaynscalls).
+
+### default JSONCall config
+
+**action**: actionId    
+**value.callback**: callback as string  
+**value.id**: unique id that indentify the call instance in the callback    
+**value.parameter**: contained in callback without modification     
+**data**: call specific data    
+
+```json
 {
-    "action": 1,
-    "value": {
-        "callback": "callBack",
-        "id": 0,
-        "parameter": {},
-        "data": {
-            "tobitAccessToken": "testToken"
-        }
-    }
+  "action": "1",
+  "value": {
+    "callback": "callback",
+    "id": 1,
+    "parameter": {},
+    "data": {}
+  }
 }
-        </pre>
-    </td>
-    <td></td>
-</tr>
-    </tbody>
-</table>
+```
+
+### [List of all JSONCalls](/Jsoncalls-list)
+
+
+
+----
+
+#### Deprecated Native Functions 
+
+#### document.defaultView.external (Clipinc)
+* document.defaultView.external.chayns.getAccessToken();
+* document.defaultView.external.chayns.setAccessToken(accessToken);
+* document.defaultView.external.chayns.getKeyValue(key);
+* document.defaultView.external.chayns.putKeyValue(key, value);
+* document.defaultView.external.chayns.refreshDisplay();
+* document.defaultView.external.window.close();
+* document.defaultView.external.window.resizeTo(x, y);
+
+#### document.parentWindow.external (David Windows)
+* document.parentWindow.external.Chayns.GetAccessToken()
+* document.parentWindow.external.Chayns.SetAccessToken(accessToken);
+* document.parentWindow.external.Chayns.GetKeyValue(key);
+* document.parentWindow.external.Chayns.PutKeyValue(key, value);
+* document.parentWindow.external.Chayns.RefreshDisplay();
+* document.parentWindow.external.Window.Close();
+* document.parentWindow.external.Window.ResizeTo(x, y);
