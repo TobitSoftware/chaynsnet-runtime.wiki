@@ -1,3 +1,4 @@
+```javascript
 const getWrapper = (body) => (
     `<table dir="auto">
     <thead>
@@ -67,3 +68,4 @@ const config = [
 ];
 
 outputTable(config);
+```
