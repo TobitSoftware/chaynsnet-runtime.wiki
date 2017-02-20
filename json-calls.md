@@ -1,6 +1,6 @@
 ## ChaynsWebLight native JSONCalls
 
-The JSONCalls are used to communicate with the enviorments like DavidClient or Clipinc.  
+The JSONCalls are used to communicate with the environments like DavidClient or Clipinc.  
 This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produkte:chayns:chaynscalls).
 
 ### default JSONCall config
