@@ -24,7 +24,7 @@ const getRow = ({name, action, data = {}, note = ''}) => (
 ${JSON.stringify({
         "action": action,
         "value": {
-            "callback": "callBack",
+            "callback": "path.callbackName",
             "id": 0,
             "parameter": {},
             "data": data
