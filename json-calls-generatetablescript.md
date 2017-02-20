@@ -1,4 +1,3 @@
-```javascript
 const getWrapper = (body) => (
     `<table dir="auto">
     <thead>
@@ -47,11 +46,24 @@ const config = [
     {
         name: 'getAccessToken',
         action: 1,
+        data: {},
+        note: {
+            text: 'default result object.'
+        }
+    },
+    {
+        name: 'setAccessToken',
+        action: 2,
         data: {
             tobitAccessToken: 'testToken'
+        },
+        note: {
+            text: 'result object - data.',
+            json: {
+                    tobitAccessToken: 'testToken'                
+            }
         }
     }
 ];
 
 outputTable(config);
-```
