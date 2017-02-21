@@ -122,14 +122,6 @@ const config = [
         }
     },
     {
-        name: 'closeWindow',
-        action: 6,
-        data: {},
-        note: {
-            text: 'default result object.',
-        }
-    },
-    {
         name: 'resizeWindow',
         action: 7,
         data: {
