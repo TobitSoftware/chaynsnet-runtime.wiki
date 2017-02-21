@@ -1,5 +1,5 @@
 # ChaynsWebLight Wiki
 
-### Content
+### content
 * [JSONCalls](json-calls)
 * [JSONCalls List](jsoncalls-list)
