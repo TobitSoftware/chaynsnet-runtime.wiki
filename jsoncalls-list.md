@@ -1,10 +1,10 @@
 <table dir="auto">
     <thead>
         <tr>
-            <th style="text-align: center; width:15%">Name</th>
-            <th style="text-align: center; width:7%">Action</th>
-            <th style="width:68%">Example</th>
-            <th style="width:10%">Note</th>
+            <th style="text-align: center; width:15%">name</th>
+            <th style="text-align: center; width:7%">action</th>
+            <th style="width:68%">example</th>
+            <th style="width:10%">note</th>
         </tr>
     </thead>
     <tbody>
