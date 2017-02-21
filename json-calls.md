@@ -6,12 +6,15 @@ This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produ
 ```javascript
 /* DavidClient Windows */
 document.defaultView.external.jsonCall(config);
+document.defaultView.external.callbackFunction(result);
 
 /* DavidClient Mac */
 window.external.jsonCall(config);
+window.external.callbackFunction(result);
 
 /* ClipInc */
 document.defaultView.external.jsonCall(config);
+document.defaultView.external.callbackFunction(result);
 ```
 
 ### JSONCall config object
