@@ -3,6 +3,17 @@
 The JSONCalls are used to communicate with the environments like DavidClient or Clipinc.  
 This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produkte:chayns:chaynscalls).
 
+```javascript
+/* DavidClient Windows */
+document.defaultView.external.jsonCall(config);
+
+/* DavidClient Mac */
+window.external.jsonCall(config);
+
+/* ClipInc */
+document.defaultView.external.jsonCall(config);
+```
+
 ### JSONCall config object
 
 | key             	|         type        	| description                                                	|
@@ -50,6 +61,7 @@ This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produ
 ----
 
 #### Deprecated Native Functions 
+Used in older Versions of DavidClient and ClipInc
 
 ##### document.defaultView.external (Clipinc)
 * document.defaultView.external.chayns.getAccessToken();
