@@ -65,7 +65,10 @@ const config = [
         action: 1,
         data: {},
         note: {
-            text: 'default result object.'
+            text: 'result object -> data',
+            json: {
+                tobitAccessToken: 'testToken'
+            }
         }
     },
     {
@@ -75,10 +78,7 @@ const config = [
             tobitAccessToken: 'testToken'
         },
         note: {
-            text: 'result object -> data.',
-            json: {
-                tobitAccessToken: 'testToken'
-            }
+            text: 'default result object.'
         }
     },
     {
