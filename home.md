@@ -1,4 +1,4 @@
-# ChaynsWebLight Wiki
+## ChaynsWebLight Wiki
 
 ### content
 * [JSONCalls](json-calls)
