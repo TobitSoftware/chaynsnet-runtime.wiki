@@ -51,7 +51,7 @@ This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produ
 
 #### Deprecated Native Functions 
 
-#### document.defaultView.external (Clipinc)
+##### document.defaultView.external (Clipinc)
 * document.defaultView.external.chayns.getAccessToken();
 * document.defaultView.external.chayns.setAccessToken(accessToken);
 * document.defaultView.external.chayns.getKeyValue(key);
@@ -60,7 +60,7 @@ This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produ
 * document.defaultView.external.window.close();
 * document.defaultView.external.window.resizeTo(x, y);
 
-#### document.parentWindow.external (David Windows)
+##### document.parentWindow.external (David Windows)
 * document.parentWindow.external.Chayns.GetAccessToken()
 * document.parentWindow.external.Chayns.SetAccessToken(accessToken);
 * document.parentWindow.external.Chayns.GetKeyValue(key);
