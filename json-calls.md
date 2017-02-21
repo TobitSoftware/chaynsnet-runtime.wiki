@@ -61,7 +61,7 @@ document.defaultView.external.jsonCall(config);
 ----
 
 #### Deprecated Native Functions 
-Used in older Versions of DavidClient and ClipInc
+Used in older Versions of DavidClient and ClipInc.
 
 ##### document.defaultView.external (Clipinc)
 * document.defaultView.external.chayns.getAccessToken();
