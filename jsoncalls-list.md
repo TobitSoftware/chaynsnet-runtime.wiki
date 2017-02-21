@@ -122,23 +122,6 @@
         
     </td>
 </tr><tr>
-    <td style="text-align: center">closeWindow</td>
-    <td style="text-align: center">6</td>
-    <td style="width:auto">
-        <pre lang="json">{
-    "action": 6,
-    "value": {
-        "callback": "path.callbackName",
-        "id": 0,
-        "parameter": {},
-        "data": {}
-    }
-}</pre>
-    </td>
-    <td>default result object.
-        
-    </td>
-</tr><tr>
     <td style="text-align: center">resizeWindow</td>
     <td style="text-align: center">7</td>
     <td style="width:auto">
