@@ -144,3 +144,7 @@
 </tr>
     </tbody>
 </table>
+
+### update the list
+To update the list, use the [generateTableScript](json-calls-generatetablescript).
+Update the [generateTableScript wiki entrie](json-calls-generatetablescript) and executes the script after that in the chrome console. Then replace the content of this entrie with your clipboard.
