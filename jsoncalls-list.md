@@ -22,8 +22,10 @@
     }
 }</pre>
     </td>
-    <td>default result object.
-        
+    <td>result object -> data
+        <pre lang="json">{
+    "tobitAccessToken": "testToken"
+}</pre>
     </td>
 </tr><tr>
     <td style="text-align: center">setAccessToken</td>
@@ -41,10 +43,8 @@
     }
 }</pre>
     </td>
-    <td>result object -> data.
-        <pre lang="json">{
-    "tobitAccessToken": "testToken"
-}</pre>
+    <td>default result object.
+        
     </td>
 </tr><tr>
     <td style="text-align: center">getKeyValue</td>
