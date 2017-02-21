@@ -55,20 +55,33 @@ document.defaultView.external.callbackFunction(result);
 
 ### result object
 
-| key             	   |         type        	        | description                                                	                        |
-|--------------	   |:-------------------:	|------------------------------------------------------------	|
-| id        	           | number       	        | unique id that passed with config 	                                |
-| parameter 	   | object(string: any)      | parameter property from config object                	        |
-| data            	   | object(string: any)      | result data                                                                     	|
-| error                 | object                  	| only on error                                        	                                |
-| error.id             | number               	| Id of the error                                       	                                |
-| error.message  | string 	                        | error message                                     	                                |
+| key             	       |         type        	        | description                                                	                        |
+|-------------------  |:-------------------------:   |------------------------------------------------------------	|
+| id        	               | number       	                 | unique id that passed with config 	                                |
+| parameter 	       | object(string: any)           | parameter property from config object                	        |
+| data            	       | object(string: any)           | result data                                                                     	|
+| status                    | object                            	| only on error                                        	                                |
+| status.code           | number                   	| status enum                                      	                                |
+| status.description | string 	                        | optional error descripion            	                                        |
 
 ```json
 {
     "id": 1,
     "parameter": {},
-    "data": {}
+    "data": {},
+    "status":{
+         "code": 1,
+         "description"
+     }
+}
+```
+
+##### status enum
+```json
+{
+  "Error": -2,
+  "NotAvailable": -1,
+  "Success": 1
 }
 ```
 
