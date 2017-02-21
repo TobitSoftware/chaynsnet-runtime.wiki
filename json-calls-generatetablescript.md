@@ -1,3 +1,7 @@
+# JSONCalls GenerateTableScript
+This Script generates the table for the JSONCalls list wiki page.  
+To update the table just update the config at the bottom of this script.
+
 ```javascript
 const getWrapper = (body) => (
     `<table dir="auto">
@@ -36,12 +40,24 @@ const getRow = ({name, action, data = {}, note = {}}) => (
 </tr>`
 );
 
-
 const outputTable = (config) => {
     const rows = config.map(itemConfig => getRow(itemConfig));
 
-    console.log(getWrapper(rows.join('')));
+    const text = getWrapper(rows.join(''));
+
+    console.log(text);
+    copyToClipboard(text);
 };
+
+function copyToClipboard(text) {
+    var input = document.createElement('textarea');
+    document.body.appendChild(input);
+    input.value = text;
+    input.focus();
+    input.select();
+    document.execCommand('Copy');
+    input.remove();
+}
 
 const config = [
     {
@@ -59,10 +75,69 @@ const config = [
             tobitAccessToken: 'testToken'
         },
         note: {
-            text: 'result object - data.',
+            text: 'result object -> data.',
             json: {
-                    tobitAccessToken: 'testToken'                
+                tobitAccessToken: 'testToken'
             }
+        }
+    },
+    {
+        name: 'getKeyValue',
+        action: 3,
+        data: {
+            key: 'myKey'
+        },
+        note: {
+            text: 'result object -> data.',
+            json: {
+                value: 'myValue'
+            }
+        }
+    },
+    {
+        name: 'setKeyValue',
+        action: 4,
+        data: {
+            key: 'myKey',
+            value: 'myValue'
+        },
+        note: {
+            text: 'default result object.',
+        }
+    },
+    {
+        name: 'refreshChaynsIdIcons',
+        action: 5,
+        data: {},
+        note: {
+            text: 'default result object.',
+        }
+    },
+    {
+        name: 'closeWindow',
+        action: 6,
+        data: {},
+        note: {
+            text: 'default result object.',
+        }
+    },
+    {
+        name: 'closeWindow',
+        action: 6,
+        data: {},
+        note: {
+            text: 'default result object.',
+        }
+    },
+    {
+        name: 'resizeWindow',
+        action: 7,
+        data: {
+            x: 566,
+            y: 1200
+        },
+        note: {
+            text: 'default result object.',
         }
     }
 ];
