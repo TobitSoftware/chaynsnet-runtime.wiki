@@ -7,10 +7,10 @@ const getWrapper = (body) => (
     `<table dir="auto">
     <thead>
         <tr>
-            <th style="text-align: center; width:15%">name</th>
-            <th style="text-align: center; width:7%">action</th>
-            <th style="width:68%">example</th>
-            <th style="width:10%">note</th>
+            <th style="text-align: center;">name</th>
+            <th style="text-align: center;">action</th>
+            <th>example</th>
+            <th>note</th>
         </tr>
     </thead>
     <tbody>
