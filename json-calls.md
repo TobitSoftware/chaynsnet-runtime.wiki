@@ -3,8 +3,7 @@
 ### content
 * [general](#general)
 * [config object](#config-object)
-* [config object](#result-object)
-* [config object](#result-object)
+* [result object](#result-object)
 * [list of all JSONCalls](#list-of-all-jsoncalls)
 * [deprecated native functions](#deprecated-native-functions)
 
@@ -13,7 +12,6 @@
 ### general
 The JSONCalls are used to communicate with the environments like DavidClient or Clipinc.  
 This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produkte:chayns:chaynscalls).
-
 
 ```javascript
 /* DavidClient Windows */
@@ -28,6 +26,8 @@ window.external.callbackFunction(result);
 document.defaultView.external.jsonCall(config);
 document.defaultView.external.callbackFunction(result);
 ```
+
+----
 
 ### config object
 
@@ -50,6 +50,9 @@ document.defaultView.external.callbackFunction(result);
   }
 }
 ```
+
+----
+
 ### result object
 
 | key             	   |         type        	        | description                                                	                        |
@@ -69,9 +72,10 @@ document.defaultView.external.callbackFunction(result);
 }
 ```
 
-### [list of all JSONCalls](Jsoncalls-list)
+----
 
-
+### list of all JSONCalls
+A list of all JSONCalls can be found at the [JSONCalls List Wiki Page](Jsoncalls-list).
 
 ----
 
