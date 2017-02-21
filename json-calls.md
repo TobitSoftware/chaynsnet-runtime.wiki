@@ -1,7 +1,19 @@
 ## ChaynsWebLight native JSONCalls
 
+### content
+* [general](#general)
+* [config object](#config-object)
+* [config object](#result-object)
+* [config object](#result-object)
+* [list of all JSONCalls](#list-of-all-jsoncalls)
+* [deprecated native functions](#deprecated-native-functions)
+
+----
+
+### general
 The JSONCalls are used to communicate with the environments like DavidClient or Clipinc.  
 This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produkte:chayns:chaynscalls).
+
 
 ```javascript
 /* DavidClient Windows */
@@ -17,7 +29,7 @@ document.defaultView.external.jsonCall(config);
 document.defaultView.external.callbackFunction(result);
 ```
 
-### JSONCall config object
+### config object
 
 | key             	|         type        	| description                                                	|
 |-----------------	|:-------------------:	|------------------------------------------------------------	|
@@ -38,7 +50,7 @@ document.defaultView.external.callbackFunction(result);
   }
 }
 ```
-### JSONCall result object
+### result object
 
 | key             	   |         type        	        | description                                                	                        |
 |--------------	   |:-------------------:	|------------------------------------------------------------	|
@@ -57,13 +69,13 @@ document.defaultView.external.callbackFunction(result);
 }
 ```
 
-### [List of all JSONCalls](/Jsoncalls-list)
+### [list of all JSONCalls](Jsoncalls-list)
 
 
 
 ----
 
-#### Deprecated Native Functions 
+#### deprecated native functions 
 Used in older Versions of DavidClient and ClipInc.
 
 ##### document.defaultView.external (Clipinc)
