@@ -16,7 +16,11 @@ const getWrapper = (body) => (
     <tbody>
         ${body}
     </tbody>
-</table>`
+</table>
+
+### update the list
+To update the list, use the [generateTableScript](Json-call-generatetablescript).
+Update the generateTableScript Wiki entrie and executes the script after that in the chrome console. Then replace the content of this entrie with your clipboard.`
 );
 
 const getRow = ({name, action, data = {}, note = {}}) => (
