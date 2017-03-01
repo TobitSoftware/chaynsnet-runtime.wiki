@@ -1,5 +1,12 @@
 ## ChaynsWebLight Wiki
+The ChaynsWebLight is an standalone runtime environment for chayns tapps.  
+It self has no User Interface, it shows only the tapp content.
 
-### content
+### URL's
+[live](chayns2.tobit.com/ChaynsWebLight/) `https://chayns2.tobit.com/ChaynsWebLight/`
+
+[QA](//chayns3.tobit.com/QA/ChaynsWebLight/) `https://chayns3.tobit.com/QA/ChaynsWebLight/`
+
+### wiki content
 * [JSONCalls](json-calls)
 * [JSONCalls List](jsoncalls-list)
