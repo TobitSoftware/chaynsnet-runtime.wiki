@@ -9,5 +9,5 @@ It self has no User Interface, it displays only the tapp content.
 
 ### wiki content
 * [URL Parameter](url-parameter)
-* [JSONCalls](json-calls)
-* [JSONCalls List](jsoncalls-list)
+* [ JSON NativeCalls](json-calls)
+* [ JSON NativeCalls List](jsoncalls-list)
