@@ -78,7 +78,7 @@ window.external.jsonCall(config);
 ----
 
 ### list of all JSONCalls
-A list of all JSONCalls can be found at the [JSONCalls List Wiki Page](./json-native-calls).
+A list of all JSONCalls can be found at the [JSONCalls List Wiki Page](./json-native-calls-list).
 
 ----
 
