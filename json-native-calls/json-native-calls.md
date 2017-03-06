@@ -27,7 +27,7 @@ window.external.jsonCall(config);
 | value.callback  	|        string       	| path to callback function                                  	|
 | value.id        	|        number       	| unique id that indentify the call instance in the callback 	|
 | value.parameter 	| object(string: any) 	| contained in callback without modification                 	|
-| data            	| object(string: any) 	| call specific data                                         	|
+| value.data         	| object(string: any) 	| call specific data                                         	|
 
 ```json
 {
