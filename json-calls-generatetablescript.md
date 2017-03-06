@@ -1,5 +1,5 @@
 # JSONCalls GenerateTableScript
-This Script generates the table for the JSONCalls list wiki page.  
+This Script generates the table for the  JSON NativeCalls list wiki page.  
 To update the table just update the config at the bottom of this script.
 
 ```javascript
