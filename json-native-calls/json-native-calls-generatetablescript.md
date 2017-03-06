@@ -19,8 +19,8 @@ const getWrapper = (body) => (
 </table>
 
 ### How to update the table?
-To update the table, use the [generateTableScript](json-calls-generatetablescript).
-Update the [generateTableScript wiki entrie](json-calls-generatetablescript) and executes the script after that in the chrome console. Then replace the content of this entrie with your clipboard.`
+To update the table, use the [generateTableScript](./json-native-calls-generatetablescript).
+Update the [generateTableScript wiki entrie](./json-native-calls-generatetablescript) and executes the script after that in the chrome console. Then replace the content of this entrie with your clipboard.`
 );
 
 const getRow = ({name, action, data = {}, note = {}}) => (
@@ -135,6 +135,16 @@ const config = [
         note: {
             text: 'default result object.',
         }
+    },
+    {
+        name:'getSavedIntercomChats',
+        action: 8,
+        data:{
+            itemId: 'eyJhIjoiXFxcXHctdGpcXGRhdmlkXFxhcmNoaXZlXFx1c2VyXFwxMDAwNDAwMFxcaW4iLCJyIjo2NSwicyI6MzR9Cg=='
+        },
+         note: {
+             text: 'default result object.',
+         }
     }
 ];
 

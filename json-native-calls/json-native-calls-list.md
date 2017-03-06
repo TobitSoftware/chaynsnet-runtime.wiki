@@ -141,10 +141,29 @@
     <td>default result object.
         
     </td>
+</tr><tr>
+    <td style="text-align: center">getSavedIntercomChats</td>
+    <td style="text-align: center">8</td>
+    <td style="width:auto">
+        <pre lang="json">{
+    "action": 8,
+    "value": {
+        "callback": "path.callbackName",
+        "id": 0,
+        "parameter": {},
+        "data": {
+            "itemId": "eyJhIjoiXFxcXHctdGpcXGRhdmlkXFxhcmNoaXZlXFx1c2VyXFwxMDAwNDAwMFxcaW4iLCJyIjo2NSwicyI6MzR9Cg=="
+        }
+    }
+}</pre>
+    </td>
+    <td>default result object.
+        
+    </td>
 </tr>
     </tbody>
 </table>
 
 ### How to update the table?
-To update the table, use the [generateTableScript](json-native-calls-generatetablescript.md).
-Update the [generateTableScript wiki entrie](json-native-calls-generatetablescript.md) and executes the script after that in the chrome console. Then replace the content of this entrie with your clipboard.
+To update the table, use the [generateTableScript](./json-native-calls-generatetablescript).
+Update the [generateTableScript wiki entrie](./json-native-calls-generatetablescript) and executes the script after that in the chrome console. Then replace the content of this entrie with your clipboard.
