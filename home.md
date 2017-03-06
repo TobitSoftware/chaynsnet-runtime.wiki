@@ -8,6 +8,6 @@ It self has no User Interface, it displays only the tapp content.
 [QA](//chayns3.tobit.com/QA/ChaynsWebLight/) `https://chayns3.tobit.com/QA/ChaynsWebLight/`
 
 ### wiki content
-* [URL Parameter](url-parameter)
-* [ JSON NativeCalls](json-native-calls)
-* [ JSON NativeCalls List](json-native-calls-list)
+* [URL Parameter](url-parameter/url-parameter)
+* [ JSON NativeCalls](json-native-calls/json-native-calls)
+* [ JSON NativeCalls List](json-native-calls/json-native-calls-list)
