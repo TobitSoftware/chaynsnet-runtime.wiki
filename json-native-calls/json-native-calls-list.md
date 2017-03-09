@@ -177,9 +177,7 @@
     }
 }</pre>
     </td>
-    <td>default result object. 
-
- Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.
+    <td><div style="margin-bottom: 5px;">default result object.</div> Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.
         
     </td>
 </tr>

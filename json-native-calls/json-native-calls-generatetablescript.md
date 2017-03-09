@@ -154,7 +154,7 @@ const config = [
             moredata: 'ddddddddddd' 
         },
         note: {
-            text: 'default result object. \n\n Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.',
+            text: '<div style="margin-bottom: 5px;">default result object.</div> Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.',
         }
     }
 ];
