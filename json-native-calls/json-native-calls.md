@@ -50,7 +50,7 @@ window.external.jsonCall(JSON.stringify(config));
 | id        	               | number       	                 | unique id that passed with config 	                                |
 | parameter 	       | object(string: any)           | parameter property from config object                	        |
 | data            	       | object(string: any)           | result data                                                                     	|
-| status                    | object                            	|                                    	                                |
+| status                    | object                            	| contains the status information (also on success)                |
 | status.code           | number                   	| status enum                                      	                                |
 | status.description | string 	                        | optional error descripion            	                                        |
 
@@ -60,8 +60,8 @@ window.external.jsonCall(JSON.stringify(config));
     "parameter": {},
     "data": {},
     "status":{
-         "code": 1,
-         "description"
+         "code": -2,
+         "description": 'error descripion'
      }
 }
 ```
