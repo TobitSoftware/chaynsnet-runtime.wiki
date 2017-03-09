@@ -180,6 +180,26 @@
     <td><div style="margin-bottom: 5px;">default result object.</div> Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.
         
     </td>
+</tr><tr>
+    <td style="text-align: center">download</td>
+    <td style="text-align: center">10</td>
+    <td style="width:auto">
+        <pre lang="json">{
+    "action": 10,
+    "value": {
+        "callback": "path.callbackName",
+        "id": 0,
+        "parameter": {},
+        "data": {
+            "url": "https://....",
+            "name": "xyc.pdf"
+        }
+    }
+}</pre>
+    </td>
+    <td>default result object.
+        
+    </td>
 </tr>
     </tbody>
 </table>

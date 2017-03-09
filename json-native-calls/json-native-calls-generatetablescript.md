@@ -156,6 +156,17 @@ const config = [
         note: {
             text: '<div style="margin-bottom: 5px;">default result object.</div> Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.',
         }
+    },
+    {
+        name:'download',
+        action: 10,
+        data: { 
+            url: 'https://....',
+            name: 'xyc.pdf'
+        },
+        note: {
+            text: 'default result object.',
+        }
     }
 ];
 
