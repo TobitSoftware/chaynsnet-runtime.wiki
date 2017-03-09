@@ -60,8 +60,7 @@ window.external.jsonCall(JSON.stringify(config));
     "parameter": {},
     "data": {},
     "status":{
-         "code": -2,
-         "description": 'error descripion'
+         "code": 1
      }
 }
 ```
