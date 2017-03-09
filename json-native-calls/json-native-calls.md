@@ -14,7 +14,7 @@ The  JSON NativeCalls are used to communicate with the environments like DavidCl
 This is not the [JSON chaynsCalls docu](https://wiki.tobit.com/doku.php?id=produkte:chayns:chaynscalls).
 
 ```javascript
-window.external.jsonCall(config);
+window.external.jsonCall(JSON.stringify(config));
 ```
 
 ----
