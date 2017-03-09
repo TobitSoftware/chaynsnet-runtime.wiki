@@ -160,6 +160,28 @@
     <td>default result object.
         
     </td>
+</tr><tr>
+    <td style="text-align: center">setActiveIntercomMember</td>
+    <td style="text-align: center">9</td>
+    <td style="width:auto">
+        <pre lang="json">{
+    "action": 9,
+    "value": {
+        "callback": "path.callbackName",
+        "id": 0,
+        "parameter": {},
+        "data": {
+            "somedata": "asjhdajhsd",
+            "moredata": "ddddddddddd"
+        }
+    }
+}</pre>
+    </td>
+    <td>default result object. 
+
+ Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.
+        
+    </td>
 </tr>
     </tbody>
 </table>

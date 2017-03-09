@@ -142,9 +142,20 @@ const config = [
         data:{
             itemId: 'eyJhIjoiXFxcXHctdGpcXGRhdmlkXFxhcmNoaXZlXFx1c2VyXFwxMDAwNDAwMFxcaW4iLCJyIjo2NSwicyI6MzR9Cg=='
         },
-         note: {
-             text: 'default result object.',
-         }
+        note: {
+            text: 'default result object.',
+        }
+    },
+    {
+        name:'setActiveIntercomMember',
+        action: 9,
+        data: { 
+            somedata: 'asjhdajhsd',
+            moredata: 'ddddddddddd' 
+        },
+        note: {
+            text: 'default result object. \n\n Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.',
+        }
     }
 ];
 
