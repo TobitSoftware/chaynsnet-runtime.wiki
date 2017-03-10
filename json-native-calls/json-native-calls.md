@@ -31,7 +31,7 @@ window.external.jsonCall(JSON.stringify(config));
 
 ```json
 {
-  "action": "1",
+  "action": 1,
   "value": {
     "callback": "path.callbackName",
     "id": 1,
