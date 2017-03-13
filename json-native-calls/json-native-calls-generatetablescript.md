@@ -147,7 +147,7 @@ const config = [
         }
     },
     {
-        name:'setActiveIntercomMember',
+        name:'setIntercomChatData',
         action: 9,
         data: { 
             somedata: 'asjhdajhsd',
