@@ -161,7 +161,7 @@
         
     </td>
 </tr><tr>
-    <td style="text-align: center">setActiveIntercomMember</td>
+    <td style="text-align: center">setIntercomChatData</td>
     <td style="text-align: center">9</td>
     <td style="width:auto">
         <pre lang="json">{
