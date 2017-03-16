@@ -5,7 +5,6 @@
 * [config object](#config-object)
 * [result object](#result-object)
 * [list of all JSONCalls](#list-of-all-jsoncalls)
-* [deprecated native functions](#deprecated-native-functions)
 
 ----
 
@@ -77,27 +76,4 @@ window.external.jsonCall(JSON.stringify(config));
 ----
 
 ### list of all JSONCalls
-A list of all JSONCalls can be found at the [JSON NativeCalls List Wiki Page](./json-native-calls-list).
-
-----
-
-#### deprecated native functions 
-Used in older Versions of DavidClient and ClipInc.
-
-##### document.defaultView.external (Clipinc)
-* document.defaultView.external.chayns.getAccessToken();
-* document.defaultView.external.chayns.setAccessToken(accessToken);
-* document.defaultView.external.chayns.getKeyValue(key);
-* document.defaultView.external.chayns.putKeyValue(key, value);
-* document.defaultView.external.chayns.refreshDisplay();
-* document.defaultView.external.window.close();
-* document.defaultView.external.window.resizeTo(x, y);
-
-##### document.parentWindow.external (David Windows)
-* document.parentWindow.external.Chayns.GetAccessToken()
-* document.parentWindow.external.Chayns.SetAccessToken(accessToken);
-* document.parentWindow.external.Chayns.GetKeyValue(key);
-* document.parentWindow.external.Chayns.PutKeyValue(key, value);
-* document.parentWindow.external.Chayns.RefreshDisplay();
-* document.parentWindow.external.Window.Close();
-* document.parentWindow.external.Window.ResizeTo(x, y);
+A list of all JSONCalls can be found at the [JSON NativeCalls List Wiki Page](./json-native-calls/json-native-calls-list).
