@@ -4,6 +4,8 @@
 1. Clone this repository
 2. Run <code>npm i</code>
 
+> If you have no access to the internal tobit.software npm server you need to remove/replace the usage of the package `chayns-logger`.
+
 
 #### DevServer
 1. Run `npm start` to fire up the dev server
@@ -30,6 +32,12 @@ window.cwl = {
     ENV, // ENUM
     changeEnv, // Function takes ENV ENUM
     TAPPIDS, // ENUM with selected TappIds
-    loadTapp // Function takes TappIds 
+    loadTapp // Function takes a TappId 
 };
+
+/**
+ * Example: load intercom tapp over console
+ */
+window.cwl.loadTapp(window.cwl.TAPPIDS.INTERCOM)
+
 ```
