@@ -13,4 +13,4 @@ It self has no User Interface, it displays only the tapp content.
 * [Development](development)
 * [URL Parameter](url-parameter)
 * [JSON NativeCalls](json-native-calls)
-* [JSON NativeCalls List](json-native-calls/json-native-calls-list)
+    * [Call List](json-native-calls/json-native-calls-list)
