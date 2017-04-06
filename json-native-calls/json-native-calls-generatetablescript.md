@@ -32,7 +32,7 @@ const getRow = ({name, action, data = {}, note = {}}) => (
         "action": action,
         "value": {
             "callback": "path.callbackName",
-            "id": 0,
+            "id": "b3546680-1ac2-11e7-b54f-e7385e90e951",
             "parameter": {},
             "data": data
         }
