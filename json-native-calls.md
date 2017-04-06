@@ -24,7 +24,7 @@ window.external.jsonCall(JSON.stringify(config));
 |-----------------	|:-------------------:	|------------------------------------------------------------	|
 | action          	|        number       	| actionId                                                   	|
 | value.callback  	|        string       	| path to callback function                                  	|
-| value.id        	|        number       	| unique id that indentify the call instance in the callback 	|
+| value.id        	|        string      	| unique uuid (v1) that indentify the call instance in the callback 	|
 | value.parameter 	| object(string: any) 	| contained in callback without modification                 	|
 | value.data         	| object(string: any) 	| call specific data                                         	|
 
@@ -33,7 +33,7 @@ window.external.jsonCall(JSON.stringify(config));
   "action": 1,
   "value": {
     "callback": "path.callbackName",
-    "id": 1,
+    "id": "b3546680-1ac2-11e7-b54f-e7385e90e951",
     "parameter": {},
     "data": {}
   }
@@ -46,7 +46,7 @@ window.external.jsonCall(JSON.stringify(config));
 
 | key             	       |         type        	        | description                                                	                        |
 |-------------------  |:-------------------------:   |------------------------------------------------------------	|
-| id        	               | number       	                 | unique id that passed with config 	                                |
+| id        	               | string       	                 | uuid that passed with config 	                                |
 | parameter 	       | object(string: any)           | parameter property from config object                	        |
 | data            	       | object(string: any)           | result data                                                                     	|
 | status                    | object                            	| contains the status information (also on success)                |
@@ -55,7 +55,7 @@ window.external.jsonCall(JSON.stringify(config));
 
 ```json
 {
-    "id": 1,
+    "id": "b3546680-1ac2-11e7-b54f-e7385e90e951",
     "parameter": {},
     "data": {},
     "status":{
