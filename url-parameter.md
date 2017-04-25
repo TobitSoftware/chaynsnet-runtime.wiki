@@ -3,7 +3,7 @@
 |Name          |Value                      | Default  |Meaning | Optional |
 |     :---:    |            :---:         |  :---:   |   :---:    |  :---:    |
 | locationId   | valid LocationId       | 77783    | The LocationId with which the CWL is to be initialized.     |
-| tappId       | valid TappId           | -2       | The TappId of the Tapp to be called. <span #ff0000>Attention:</span> Tapp must be set to Location.      |
+| tappId       | valid TappId           | -2       | The TappId of the Tapp to be called. Attention: Tapp must be set to Location.      |
 | navigation   | 1 = show, 0 = hide       | 0        | Displays a navigation that allows it to switch between the chaynsId tapps. | x |
 | accesstoken  | TobitAccessToken         | -        | Enables the user to login directly (LocationId is taken over from the AccessToken).  | x |
 | debug        | 1, 0       | 0        | Enables Debug features.   | x |
