@@ -5,9 +5,9 @@ It self has no User Interface, it displays only the tapp content.
 >Tapps could be used without a login if the tapp is public.
 
 ### URL's
-[live v2](chayns2.tobit.com/ChaynsWebLight/v2) `https://chayns2.tobit.com/ChaynsWebLight/v2`
+[live v2](https://chayns2.tobit.com/ChaynsWebLight/v2/) `https://chayns2.tobit.com/ChaynsWebLight/v2/`
 
-[QA](//chayns3.tobit.com/QA/ChaynsWebLight/) `https://chayns3.tobit.com/QA/ChaynsWebLight/`
+[QA](https://chaynssvcqa.tobit.com/chaynsweblight/) `https://chaynssvcqa.tobit.com/chaynsweblight/`
 
 ### wiki content
 * [Development](development)
