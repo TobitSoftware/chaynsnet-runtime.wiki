@@ -1,5 +1,5 @@
 ## chayns®net runtime Wiki
-The ChaynsWebLight is an standalone runtime environment for chayns tapps.  
+The chayns®net runtime is an standalone runtime environment for chayns tapps.  
 It self has no User Interface, it displays only the tapp content.
 
 >Tapps could be used without a login if the tapp is public.
