@@ -1,4 +1,4 @@
-## ChaynsWebLight JSON NativeCalls
+## chayns®net runtime JSON NativeCalls
 
 ### content
 * [general](#general)
