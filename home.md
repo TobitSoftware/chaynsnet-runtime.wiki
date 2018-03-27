@@ -6,7 +6,8 @@ It self has no user interface, it only displays the tapp content.
 
 ### URL's
 [Live](https://frontend.tobit.com/chaynsnet-runtime/v2/) `https://frontend.tobit.com/chaynsnet-runtime/v2/`
-> The URL `https://chayns2.tobit.com/ChaynsWebLight/v2/` is deprecated please update to the new live URL.
+> The URL `https://chayns2.tobit.com/ChaynsWebLight/v2/` is deprecated, please update to the new live URL.  
+> The URL `https://chayns2.tobit.com/ChaynsWebLight/v1/` is deprecated, update to version 2 or use the new live URL with /v1/ instead.
 
 [Staging](https://chaynssvcqa.tobit.com/chaynsweblight/) `https://chaynssvcqa.tobit.com/chaynsweblight/`
 
