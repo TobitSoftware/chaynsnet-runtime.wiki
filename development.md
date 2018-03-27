@@ -18,13 +18,13 @@
 #### Building
 Use `npm run build` to build the project in production.
 
-Use `npm run build:qa` to build the project with source-maps in qa.
+Use `npm run build:staging` to build the project with source-maps in staging.
 
 #### Debug functions
-Debug functions could be found under `window.cwl`.
+Debug functions could be found under `window.cnrt`.
 
 ```javascript
-window.cwl = {
+window.cnrt = {
     ConsoleLogger: {
         LEVELS, // ENUM
         setLevel // Function takes LEVELS ENUM
@@ -38,6 +38,5 @@ window.cwl = {
 /**
  * Example: load intercom tapp over console
  */
-window.cwl.loadTapp(window.cwl.TAPPIDS.INTERCOM)
-
+window.cnrt.loadTapp(window.cwl.TAPPIDS.INTERCOM)
 ```
