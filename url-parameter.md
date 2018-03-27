@@ -12,4 +12,4 @@
 | logLevel        | NONE=0, ERROR=1, WARN=2, INFO=3, DEBUG=4       | 1  | Sets the logLevel of the consoleLogger.   | x |
 | debug           |         -                 | -        | Enables Debug features.   | x |
 
-If the LocationId or the TappId are missing the cnrt reloads with the missing URL Parameters.
+The chayns®net-runtime appends not optional URL parameters automatically with their default values if not given.
