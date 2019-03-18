@@ -22,11 +22,10 @@
     }
 }</pre>
     </td>
-    <td>result object -> data
+    <td>Needs to be a userToken.<br/> result object -> data
         <pre lang="json">{
     "tobitAccessToken": "testToken"
-}</pre>
-    </td>
+}</pre> </td>
 </tr><tr>
     <td style="text-align: center">setAccessToken</td>
     <td style="text-align: center">2</td>
@@ -43,9 +42,8 @@
     }
 }</pre>
     </td>
-    <td>default result object.
-        
-    </td>
+    <td>The token is a renewToken.<br/> default result object.
+         </td>
 </tr><tr>
     <td style="text-align: center">getKeyValue</td>
     <td style="text-align: center">3</td>
@@ -65,8 +63,7 @@
     <td>result object -> data.
         <pre lang="json">{
     "value": "myValue"
-}</pre>
-    </td>
+}</pre> </td>
 </tr><tr>
     <td style="text-align: center">setKeyValue</td>
     <td style="text-align: center">4</td>
@@ -85,8 +82,7 @@
 }</pre>
     </td>
     <td>default result object.
-        
-    </td>
+         </td>
 </tr><tr>
     <td style="text-align: center">refreshChaynsIdIcons</td>
     <td style="text-align: center">5</td>
@@ -102,8 +98,7 @@
 }</pre>
     </td>
     <td>default result object.
-        
-    </td>
+         </td>
 </tr><tr>
     <td style="text-align: center">closeWindow</td>
     <td style="text-align: center">6</td>
@@ -119,8 +114,7 @@
 }</pre>
     </td>
     <td>default result object.
-        
-    </td>
+         </td>
 </tr><tr>
     <td style="text-align: center">resizeWindow</td>
     <td style="text-align: center">7</td>
@@ -139,8 +133,7 @@
 }</pre>
     </td>
     <td>default result object.
-        
-    </td>
+         </td>
 </tr><tr>
     <td style="text-align: center">getSavedIntercomChats</td>
     <td style="text-align: center">8</td>
@@ -158,8 +151,7 @@
 }</pre>
     </td>
     <td>default result object.
-        
-    </td>
+         </td>
 </tr><tr>
     <td style="text-align: center">setIntercomChatData</td>
     <td style="text-align: center">9</td>
@@ -178,8 +170,7 @@
 }</pre>
     </td>
     <td><div style="margin-bottom: 5px;">default result object.</div> Everything in data you will get back with call 8 under data.Message.MessageData.intercom.data.more data.
-        
-    </td>
+         </td>
 </tr><tr>
     <td style="text-align: center">download</td>
     <td style="text-align: center">10</td>
@@ -198,8 +189,7 @@
 }</pre>
     </td>
     <td>default result object.
-        
-    </td>
+         </td>
 </tr>
     </tbody>
 </table>
