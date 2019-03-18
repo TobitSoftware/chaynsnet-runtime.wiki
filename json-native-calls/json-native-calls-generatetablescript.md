@@ -39,8 +39,7 @@ const getRow = ({name, action, data = {}, note = {}}) => (
     }, null, 4)}</pre>
     </td>
     <td>${note.text || ''}
-        ${note.json ? `<pre lang="json">${JSON.stringify(note.json, null, 4)}</pre>` : ''}
-    </td>
+        ${note.json ? `<pre lang="json">${JSON.stringify(note.json, null, 4)}</pre>` : ''} </td>
 </tr>`
 );
 
@@ -69,7 +68,7 @@ const config = [
         action: 1,
         data: {},
         note: {
-            text: 'result object -> data',
+            text: 'Needs to be a userToken.<br/> result object -> data',
             json: {
                 tobitAccessToken: 'testToken'
             }
@@ -82,7 +81,7 @@ const config = [
             tobitAccessToken: 'testToken'
         },
         note: {
-            text: 'default result object.'
+            text: 'The Token is a renew Token.<br/> default result object.'
         }
     },
     {
